@@ -1,0 +1,11 @@
+D:\projects\up_pr7_Savitsin\bin\Debug\up_pr7_Savitsin.exe.config
+D:\projects\up_pr7_Savitsin\bin\Debug\up_pr7_Savitsin.exe
+D:\projects\up_pr7_Savitsin\bin\Debug\up_pr7_Savitsin.pdb
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.csproj.AssemblyReference.cache
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.Form1.resources
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.Properties.Resources.resources
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.csproj.GenerateResource.cache
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.csproj.CoreCompileInputs.cache
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.exe
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.pdb
+D:\projects\up_pr7_Savitsin\obj\Debug\up_pr7_Savitsin.Form2.resources
